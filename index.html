@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Sound Journey">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="apple-touch-icon" href="https://healerit.github.io/sound-journey-assets/icon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="https://healerit.github.io/sound-journey-assets/icon.png">
+<link rel="icon" type="image/png" href="https://healerit.github.io/sound-journey-assets/icon.png">
+<title>Sound Journey</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { height: 100%; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: #fdf8f4; color: #5a4636;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    text-align: center; padding: 24px;
+  }
+  img.logo { width: 160px; height: 160px; margin-bottom: 8px; }
+  h1 { font-size: 24px; letter-spacing: 1px; font-weight: 600; margin-bottom: 4px; }
+  p.sub { color: #8b6f5e; font-size: 14px; margin-bottom: 28px; }
+  a.btn {
+    display: inline-block; background: #8b6f5e; color: #fff; text-decoration: none;
+    padding: 15px 34px; font-size: 17px; font-weight: 600; border-radius: 10px;
+  }
+  a.btn:active { background: #6d5648; }
+  .install {
+    margin-top: 32px; font-size: 13px; color: #999; max-width: 280px; line-height: 1.5;
+  }
+</style>
+<script>
+  // App URL — the actual client lookup web app
+  var APP = "https://script.google.com/macros/s/AKfycbxZIUiBWDGkKku4qGW91MmqNrxMxrDg8xZF6yq8TgygCEoh1z1hAmyWA68TxG-lfaag/exec";
+  // If launched from the home screen icon (standalone), go straight to the app.
+  if (window.navigator.standalone === true) {
+    window.location.replace(APP);
+  }
+</script>
+</head>
+<body>
+  <img class="logo" src="https://healerit.github.io/sound-journey-assets/icon.png" alt="Sound Journey">
+  <h1>SOUND JOURNEY</h1>
+  <p class="sub">Client Lookup</p>
+  <a class="btn" href="https://script.google.com/macros/s/AKfycbxZIUiBWDGkKku4qGW91MmqNrxMxrDg8xZF6yq8TgygCEoh1z1hAmyWA68TxG-lfaag/exec">Open Client Lookup</a>
+  <p class="install">To install: tap the <strong>Share</strong> button, then <strong>Add to Home Screen</strong>. The bowl logo will be the icon.</p>
+</body>
+</html>
